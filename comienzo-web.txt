@@ -1,0 +1,680 @@
+Roadmap para desarrollar la web de FLORENLAC
+1. Objetivo de la web
+
+Crear una web institucional one page scroll, con posibilidad de sumar páginas internas simples, orientada a clientes B2B: fábricas de alimentos, heladerías, panaderías, alfajorerías, churrerías, caterings, distribuidores y elaboradores artesanales.
+
+La web debe posicionar a FLORENLAC como:
+
+fábrica confiable de insumos lácteos y alimenticios, con foco en dulce de leche, productos frescos, membrillo y soluciones para producción gastronómica.
+
+Visualmente debe respetar el sistema de marca del manual: azul primario #2D4293, celeste #61ACEC, blanco, estética limpia, fuerte presencia de packaging y productos protagonistas.
+
+2. Estructura recomendada del sitio
+
+Aunque sea una one page, recomiendo armarla con esta lógica:
+
+Página principal
+
+URL: /
+
+Secciones:
+
+Hero
+La Empresa
+Historia / Trayectoria
+Productos
+Usos / Aplicaciones
+Clientes / Rubros
+Distribución
+CTA Distribuidores
+Ubicación
+Contacto
+Footer
+Páginas complementarias recomendadas
+
+Aunque la navegación principal sea one page, conviene generar algunas páginas extra para SEO, campañas y escalabilidad.
+
+/productos
+
+Catálogo ampliado de productos.
+
+Sirve para mostrar categorías, fichas de producto y usos recomendados.
+
+/distribuidores
+
+Landing específica para captar distribuidores.
+
+Debe tener formulario orientado a distribución, zonas de cobertura y argumentos comerciales.
+
+/contacto
+
+Página simple de contacto, mapa, datos comerciales y formulario.
+
+/politica-de-privacidad
+
+Necesaria si hay formulario.
+
+/gracias
+
+Página de confirmación luego de enviar un formulario.
+
+Mensaje sugerido:
+
+Gracias por contactarte con FLORENLAC. Recibimos tu consulta y nuestro equipo comercial se comunicará a la brevedad.
+
+3. Mapa del sitio
+/
+├── #inicio
+├── #empresa
+├── #historia
+├── #productos
+├── #usos
+├── #clientes
+├── #distribucion
+├── #contacto
+│
+├── /productos
+├── /distribuidores
+├── /contacto
+├── /politica-de-privacidad
+└── /gracias
+4. Estructura visual de la one page
+1. Hero
+
+Objetivo: impacto inmediato.
+
+Contenido:
+
+Título:
+
+Insumos lácteos para quienes hacen grandes productos
+
+Subtítulo:
+
+Dulce de leche, quesos, ricota, membrillo y productos clave para heladerías, panaderías, fábricas de alimentos, churrerías, alfajorerías, caterings y elaboradores artesanales.
+
+Botones:
+
+Ver productos
+Quiero ser distribuidor
+
+Visual:
+
+Producto protagonista: dulce de leche clásico y repostero.
+
+2. La Empresa
+
+Título:
+
+Una fábrica detrás de muchos sabores
+
+Texto:
+
+FLORENLAC fabrica productos lácteos e insumos alimenticios pensados para producción gastronómica, industria alimenticia y distribución. Acompañamos a quienes elaboran todos los días con productos confiables, versátiles y de calidad constante.
+
+Bloques:
+
+Producción propia
+Trayectoria familiar
+Atención comercial
+Calidad para elaboradores
+3. Historia
+
+Título:
+
+Tradición familiar, oficio y crecimiento
+
+Formato:
+
+Timeline con 3 o 4 hitos.
+
+Ejemplo:
+
+Origen familiar
+Consolidación como fábrica
+Desarrollo de líneas para producción
+Presente: abastecimiento a comercios, industrias y distribuidores
+4. Productos
+
+Título:
+
+Productos FLORENLAC
+
+Categorías:
+
+Dulce de leche
+
+Productos destacados:
+
+Dulce de Leche Clásico
+Dulce de Leche Repostero
+Dulce de Leche Facturero, si corresponde
+
+Usos:
+
+Helados, alfajores, churros, galletitas, facturas, repostería.
+
+Membrillo
+
+Producto:
+
+Confitura de Membrillo
+
+Usos:
+
+Pepas, pastafrolas, panadería, repostería.
+
+Quesos
+
+Productos:
+
+Queso fresco
+Queso cremoso
+Queso reggianito
+Otros según catálogo
+Ricota y frescos
+
+Productos:
+
+Ricota
+Lácteos frescos
+Otros productos disponibles
+Otros productos
+
+Espacio para completar con el listado final.
+
+5. Usos
+
+Título:
+
+Hechos para quienes elaboran
+
+Galería visual:
+
+Churros
+Helados
+Alfajores
+Galletitas
+Pepas de membrillo
+Panadería
+Empanadas
+Catering
+Pastas
+Repostería
+
+Formato ideal:
+
+Grid de fotos con texto superpuesto.
+
+Ejemplo:
+
+Dulce de Leche Repostero — Ideal para alfajores, churros y rellenos.
+
+6. Clientes
+
+Título:
+
+Acompañamos a quienes producen sabor
+
+Rubros:
+
+Heladerías
+Panaderías
+Fábricas de galletitas
+Churrerías
+Alfajorerías
+Caterings
+Fábricas de alimentos
+Distribuidores
+Elaboradores artesanales
+
+Frase institucional:
+
+Somos parte silenciosa de grandes productos.
+
+7. Distribución
+
+Título:
+
+Distribución para comercios, industrias y elaboradores
+
+Texto:
+
+FLORENLAC trabaja con clientes comerciales que necesitan continuidad, calidad y productos confiables para su producción diaria. Atendemos consultas mayoristas y oportunidades de distribución.
+
+Bloques:
+
+Atención mayorista
+Productos de alta rotación
+Línea para producción
+Consultas comerciales
+Oportunidad para distribuidores
+8. CTA distribuidores
+
+Título:
+
+¿Querés ser distribuidor FLORENLAC?
+
+Texto:
+
+Sumá a tu cartera productos lácteos e insumos alimenticios pensados para abastecer industrias, comercios gastronómicos y elaboradores.
+
+Botón:
+
+Quiero ser distribuidor
+
+9. Ubicación y contacto
+
+Título:
+
+Hablemos de tu producción
+
+Elementos:
+
+Mapa de Google
+Dirección
+Teléfono
+WhatsApp
+Email comercial
+Formulario
+
+Campos del formulario:
+
+Nombre y apellido
+Empresa
+Rubro
+Localidad
+Teléfono
+Email
+Producto de interés
+Mensaje
+5. Archivos que conviene generar
+
+Para trabajar ordenado con Claude, lo ideal es crear esta estructura:
+
+florenlac-web/
+│
+├── README.md
+├── package.json
+├── next.config.js
+├── tailwind.config.js
+├── postcss.config.js
+├── .env.example
+├── .gitignore
+│
+├── public/
+│   ├── logo-florenlac.svg
+│   ├── favicon.ico
+│   ├── og-image.jpg
+│   ├── images/
+│   │   ├── hero-dulce-de-leche.jpg
+│   │   ├── producto-dulce-clasico.jpg
+│   │   ├── producto-dulce-repostero.jpg
+│   │   ├── producto-membrillo.jpg
+│   │   ├── producto-quesos.jpg
+│   │   ├── uso-churros.jpg
+│   │   ├── uso-helados.jpg
+│   │   ├── uso-alfajores.jpg
+│   │   ├── uso-pepas.jpg
+│   │   ├── uso-panaderia.jpg
+│   │   └── fabrica.jpg
+│
+├── src/
+│   ├── app/
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   ├── productos/
+│   │   │   └── page.tsx
+│   │   ├── distribuidores/
+│   │   │   └── page.tsx
+│   │   ├── contacto/
+│   │   │   └── page.tsx
+│   │   ├── gracias/
+│   │   │   └── page.tsx
+│   │   └── politica-de-privacidad/
+│   │       └── page.tsx
+│   │
+│   ├── components/
+│   │   ├── Header.tsx
+│   │   ├── Footer.tsx
+│   │   ├── Hero.tsx
+│   │   ├── CompanySection.tsx
+│   │   ├── HistorySection.tsx
+│   │   ├── ProductsSection.tsx
+│   │   ├── UsesSection.tsx
+│   │   ├── ClientsSection.tsx
+│   │   ├── DistributionSection.tsx
+│   │   ├── DistributorCTA.tsx
+│   │   ├── ContactSection.tsx
+│   │   ├── ProductCard.tsx
+│   │   ├── UseCard.tsx
+│   │   └── ContactForm.tsx
+│   │
+│   ├── data/
+│   │   ├── products.ts
+│   │   ├── uses.ts
+│   │   ├── clients.ts
+│   │   └── navigation.ts
+│   │
+│   ├── styles/
+│   │   └── globals.css
+│   │
+│   └── lib/
+│       └── utils.ts
+6. Stack recomendado
+
+Para hacerlo prolijo, rápido y publicable:
+
+Frontend: Next.js
+Estilos: Tailwind CSS
+Animaciones suaves: Framer Motion
+Formularios: Formspree, Resend, Netlify Forms o integración propia
+Hosting: Vercel
+Dominio: el que tenga FLORENLAC o uno nuevo
+SEO: metadata de Next.js + Open Graph + estructura semántica
+Analytics: Google Analytics o Plausible
+
+7. Contenido que hay que preparar antes de pasarlo a Claude
+Textos
+
+Necesitamos definir o completar:
+
+- Historia real de FLORENLAC
+- Año de inicio, si quieren mostrarlo
+- Dirección exacta
+- Teléfono comercial
+- WhatsApp
+- Email
+- Zonas de distribución
+- Listado final de productos
+- Presentaciones / formatos / kilos
+- Datos legales si van en footer
+Imágenes
+- Logo en SVG o PNG transparente
+- Fotos de productos reales
+- Fotos de packaging
+- Fotos de fábrica
+- Fotos gastronómicas de usos
+- Imagen para compartir en redes: og-image.jpg
+Marca
+
+Del manual:
+
+Azul primario: #2D4293
+Celeste secundario: #61ACEC
+Blanco: #FFFFFF
+Estilo: limpio, industrial, confiable, familiar, alimenticio
+Packaging protagonista: dulce de leche, quesos, ricota, membrillo
+8. Prompt maestro para Claude
+
+Este sería el prompt principal para empezar el desarrollo:
+
+Actuá como desarrollador frontend senior, diseñador UI y copywriter web B2B.
+
+Necesito crear una web institucional one page scroll para FLORENLAC, una fábrica de productos lácteos e insumos alimenticios orientados a empresas, fábricas de alimentos, fábricas de galletitas, churrerías, heladerías, panaderías, alfajorerías, catering, distribuidores y elaboradores artesanales.
+
+La web debe tener como protagonistas el Dulce de Leche Clásico y el Dulce de Leche Repostero. Luego deben destacarse la Confitura de Membrillo, quesos frescos, ricota y otros productos del catálogo. El tono debe ser confiable, industrial, familiar, argentino, comercial y apetitoso.
+
+Crear el sitio con Next.js, TypeScript y Tailwind CSS. Debe ser responsive, rápido, con navegación sticky, scroll suave, buenas prácticas SEO, formulario de contacto y CTA destacado para “¿Querés ser distribuidor FLORENLAC?”.
+
+Usar esta estructura de secciones en la home:
+1. Hero
+2. La Empresa
+3. Historia
+4. Productos
+5. Usos
+6. Clientes
+7. Distribución
+8. CTA para distribuidores
+9. Ubicación con mapa
+10. Contacto
+11. Footer
+
+Además crear páginas internas:
+- /productos
+- /distribuidores
+- /contacto
+- /gracias
+- /politica-de-privacidad
+
+La dirección visual debe tomar como base el manual de marca: azul primario #2D4293, celeste secundario #61ACEC y blanco. Usar una estética limpia, moderna, con mucha presencia de producto, detalles gráficos inspirados en etiquetas y packaging, titulares fuertes y una sensación de fábrica seria pero cercana.
+
+Generá todos los archivos necesarios, componentes reutilizables, datos separados en archivos dentro de /data y contenido editable. Donde falten datos reales, dejar placeholders claros como [TELÉFONO], [EMAIL], [DIRECCIÓN], [AÑO DE FUNDACIÓN], [ZONAS DE DISTRIBUCIÓN].
+9. Prompt para pedirle a Claude que genere el código
+
+Después del prompt maestro, usar este:
+
+Generá el proyecto completo en Next.js con App Router, TypeScript y Tailwind CSS.
+
+Necesito que me entregues:
+1. Estructura completa de carpetas.
+2. Contenido de cada archivo.
+3. Componentes separados por sección.
+4. Archivos de datos editables para productos, usos, clientes y navegación.
+5. Estilos globales.
+6. Metadata SEO.
+7. Formulario de contacto funcional con placeholders.
+8. Instrucciones para correr el proyecto localmente.
+9. Instrucciones para deploy en Vercel.
+
+No uses librerías innecesarias. Priorizá performance, diseño responsive, accesibilidad básica y código limpio.
+10. Prompt para mejorar diseño visual
+Ahora mejorá la interfaz visual para que se sienta más premium, alimenticia e industrial.
+
+Aplicá:
+- Fondo blanco con bloques azules.
+- Uso fuerte de #2D4293 para encabezados, botones y secciones destacadas.
+- Uso de #61ACEC para detalles, líneas, acentos y hover states.
+- Cards limpias para productos.
+- Hero con producto protagonista.
+- CTA de distribuidores muy visible.
+- Galería de usos con fotos gastronómicas.
+- Animaciones sutiles al hacer scroll.
+- Tipografía fuerte para titulares y legible para textos.
+- Diseño mobile-first.
+
+Mantené el sitio sobrio, confiable y B2B, evitando que parezca una web infantil o demasiado retail.
+11. Prompt para SEO
+Optimizá el sitio para SEO local e industrial.
+
+Crear:
+- Title y meta description para la home.
+- Metadata para /productos, /distribuidores y /contacto.
+- Encabezados H1, H2 y H3 correctos.
+- Textos con keywords naturales relacionadas con:
+  fábrica de dulce de leche
+  dulce de leche repostero
+  dulce de leche para heladerías
+  dulce de leche para alfajores
+  insumos para panaderías
+  productos lácteos para gastronomía
+  distribuidor de lácteos
+  fábrica de productos lácteos
+- Open Graph para compartir en redes.
+- Sitemap básico.
+- Robots.txt.
+12. Prompt para carga de productos
+
+Cuando tengas el listado final de productos, usar este formato:
+
+Te paso el listado de productos de FLORENLAC. Convertí esta información en un archivo products.ts bien estructurado.
+
+Cada producto debe tener:
+- id
+- nombre
+- categoría
+- descripción corta
+- usos recomendados
+- presentación o formato, si existe
+- imagen
+- destacado true/false
+
+Agrupá los productos por categorías:
+- Dulce de leche
+- Membrillo
+- Quesos
+- Ricota y frescos
+- Otros
+
+Dejá como destacados principales:
+- Dulce de Leche Clásico
+- Dulce de Leche Repostero
+13. Archivo de productos sugerido
+
+Ejemplo inicial para src/data/products.ts:
+
+export const products = [
+  {
+    id: "dulce-de-leche-clasico",
+    name: "Dulce de Leche Clásico",
+    category: "Dulce de leche",
+    description:
+      "Dulce de leche de sabor tradicional, ideal para elaboraciones gastronómicas, heladería, panadería y repostería.",
+    uses: ["Helados", "Panadería", "Alfajores", "Churros", "Repostería"],
+    image: "/images/producto-dulce-clasico.jpg",
+    featured: true,
+  },
+  {
+    id: "dulce-de-leche-repostero",
+    name: "Dulce de Leche Repostero",
+    category: "Dulce de leche",
+    description:
+      "Formulación pensada para rellenos, coberturas y preparaciones que requieren mayor consistencia.",
+    uses: ["Alfajores", "Churros", "Galletitas", "Facturas", "Tortas"],
+    image: "/images/producto-dulce-repostero.jpg",
+    featured: true,
+  },
+  {
+    id: "confitura-de-membrillo",
+    name: "Confitura de Membrillo",
+    category: "Membrillo",
+    description:
+      "Producto versátil para panadería, repostería y elaboraciones tradicionales.",
+    uses: ["Pepas", "Pastafrola", "Panadería", "Repostería"],
+    image: "/images/producto-membrillo.jpg",
+    featured: false,
+  },
+  {
+    id: "ricota",
+    name: "Ricota",
+    category: "Ricota y frescos",
+    description:
+      "Producto fresco para elaboraciones gastronómicas, panadería, pastas y catering.",
+    uses: ["Pastas", "Empanadas", "Panadería", "Catering"],
+    image: "/images/producto-ricota.jpg",
+    featured: false,
+  },
+];
+14. Archivo de usos sugerido
+
+src/data/uses.ts
+
+export const uses = [
+  {
+    title: "Churros",
+    product: "Dulce de Leche Repostero",
+    image: "/images/uso-churros.jpg",
+  },
+  {
+    title: "Helados",
+    product: "Dulce de Leche Clásico",
+    image: "/images/uso-helados.jpg",
+  },
+  {
+    title: "Alfajores",
+    product: "Dulce de Leche Repostero",
+    image: "/images/uso-alfajores.jpg",
+  },
+  {
+    title: "Pepas de membrillo",
+    product: "Confitura de Membrillo",
+    image: "/images/uso-pepas.jpg",
+  },
+  {
+    title: "Panadería",
+    product: "Línea FLORENLAC",
+    image: "/images/uso-panaderia.jpg",
+  },
+  {
+    title: "Catering",
+    product: "Ricota y frescos",
+    image: "/images/uso-catering.jpg",
+  },
+];
+15. Deploy: cómo dejarlo online
+Opción recomendada: Vercel
+
+Pasos:
+
+Crear proyecto local con Next.js.
+Subir el código a GitHub.
+Crear cuenta en Vercel.
+Importar el repositorio.
+Configurar variables de entorno si el formulario usa un servicio externo.
+Publicar.
+Conectar dominio.
+Activar HTTPS.
+Revisar versión mobile.
+Enviar sitemap a Google Search Console.
+Comandos base
+npx create-next-app@latest florenlac-web
+cd florenlac-web
+npm install
+npm run dev
+
+Si usás Tailwind desde el setup inicial de Next, mejor.
+
+Para subir a GitHub:
+
+git init
+git add .
+git commit -m "Sitio inicial FLORENLAC"
+git branch -M main
+git remote add origin URL_DEL_REPOSITORIO
+git push -u origin main
+
+Para producción:
+
+npm run build
+16. Checklist antes de publicar
+[ ] Logo correcto cargado
+[ ] Colores de marca aplicados
+[ ] Fotos optimizadas
+[ ] Textos revisados
+[ ] Productos cargados
+[ ] Formulario funcionando
+[ ] WhatsApp funcionando
+[ ] Mapa correcto
+[ ] Links del menú funcionando
+[ ] Responsive mobile revisado
+[ ] SEO básico cargado
+[ ] Favicon cargado
+[ ] Open Graph configurado
+[ ] Página de gracias funcionando
+[ ] Política de privacidad creada
+[ ] Dominio conectado
+[ ] HTTPS activo
+17. Entregables finales
+
+Al terminar, deberías tener:
+
+1. Web one page responsive.
+2. Página de productos.
+3. Landing para distribuidores.
+4. Página de contacto.
+5. Página de gracias.
+6. Política de privacidad.
+7. Formulario conectado.
+8. Dominio online.
+9. SEO básico.
+10. Archivos editables de productos y contenidos.
+18. Recomendación final
+
+Para Claude, lo mejor es trabajar en 4 tandas:
+
+Primero: pedir estructura y código base.
+Segundo: pedir diseño visual refinado según marca.
+Tercero: cargar productos reales.
+Cuarto: optimizar SEO, performance y deploy.
+
+Así evitás que Claude mezcle todo, rompa estilos o invente productos. Primero estructura, después diseño, después contenido, después publicación.
